@@ -1,4 +1,0 @@
-nltk
-jieba
-rouge-chinese
-evaluate>=0.4.0

@@ -13,11 +13,7 @@ pip install -e ".[torch,metrics]"
 
 ## 💡 Data
 
-- `data` folder has 15 tasks of Long Sequence Benchmark.
-
-- Download the datasets from official websites.
-
-- We unified the formats of the above datasets; prepare them from the official sources.
+- 15 tasks of Long Sequence Benchmark are used. The datasets and development tests are not tracked in this repository; download them from the official benchmark sources.
 
 
 ## Run
