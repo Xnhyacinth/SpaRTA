@@ -1,11 +1,13 @@
-# DATA
+# SpaRTA: Spectral Disentanglement: Rank-Aware Task Adaptation for Rehearsal-free Continual Learning in LLMs
+
+[arXiv](https://arxiv.org/abs/2502.11482) · [ACL Anthology](https://aclanthology.org/2026.acl-long.334/)
 
 ## 🛠 Requirements
 
 Install LLaMA-Factory following [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory).
 
 ```bash
-cd DATA
+cd SpaRTA
 pip install -e ".[torch,metrics]"
 ```
 
@@ -15,7 +17,7 @@ pip install -e ".[torch,metrics]"
 
 - Download the datasets from official websites.
 
-- From Google drive: (we unified the formats of the above datasets). [Link]()
+- We unified the formats of the above datasets; prepare them from the official sources.
 
 
 ## Run
@@ -72,10 +74,24 @@ Coming Soon!
 
 If you find our work useful in your research and would like to cite our project, please use the following citation: found this work useful, please consider giving this repository a star and citing our paper as follows:
 ```bibtex
-@article{liao2025data,
-	title={DATA: Decomposed Attention-based Task Adaptation for Rehearsal-Free Continual Learning},
-	author={Liao, Huanxuan and He, Shizhu and Hao, Yupu and Zhao, Jun and Liu, Kang },
-	journal={arXiv preprint arXiv:2502.11482},
-	year={2025}
+@inproceedings{liao-etal-2026-spectral,
+    title = "Spectral Disentanglement: Rank-Aware Task Adaptation for Rehearsal-free Continual Learning in {LLM}s",
+    author = "Liao, Huanxuan  and
+      He, Shizhu  and
+      Hao, Yupu  and
+      Wang, Yequan  and
+      Teng, Wenhao  and
+      Liao, Xiangwen  and
+      Zhao, Jun  and
+      Liu, Kang",
+    booktitle = "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    month = jul,
+    year = "2026",
+    address = "San Diego, California, United States",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.acl-long.334/",
+    doi = "10.18653/v1/2026.acl-long.334",
+    pages = "7360--7376",
+    ISBN = "979-8-89176-390-6"
 }
 ```
